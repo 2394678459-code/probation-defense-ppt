@@ -1,0 +1,4 @@
+python-pptx>=1.0.0
+# Optional, only for previews:
+# pymupdf
+# pillow
